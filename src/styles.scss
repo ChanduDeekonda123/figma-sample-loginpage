@@ -1,1 +1,13 @@
-/* You can add global styles to this file, and also import other style files */
+// @reference "tailwindcss";
+// // body {
+// //   font-family: 'Space Grotesk', sans-serif;
+// //   font-size: 20px;
+// //   line-height: 28px;
+// // }
+@tailwind utilities;
+:root {
+  --color-primary: #191a23;
+  --color-secondary: #b9ff66;
+  --color-loginprimary: #181818;
+  --color-loginsecondary: #444445;
+}

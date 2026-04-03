@@ -1,0 +1,168 @@
+@reference "tailwindcss";
+body {
+  font-family: 'Space Grotesk', sans-serif;
+  font-size: 20px;
+  line-height: 28px;
+}
+.container {
+  @apply max-w-360 w-full mx-auto px-25;
+}
+.header {
+  @apply h-17 mt-15 flex justify-between items-center;
+  .nav-bar ul {
+    @apply flex gap-10;
+  }
+  .cta {
+    @apply border  border-gray-900 px-9 py-5 rounded-xl;
+  }
+}
+.top-header {
+  @apply flex justify-between items-center py-17.5;
+  .left-content {
+    @apply flex flex-col gap-8.75 w-125 h-auto;
+    h1 {
+      @apply text-[60px] leading-17.5;
+    }
+    p {
+      @apply text-[20px] leading-7 max-w-124.5;
+    }
+    button {
+      @apply px-9 py-5  text-white rounded-lg;
+    }
+  }
+}
+.company-logos {
+  @apply flex items-center justify-between;
+}
+.services {
+  @apply mt-36.5 mb-25 flex flex-col justify-center;
+  .service-tittle {
+    @apply flex flex-col items-center px-5 h-12.75 gap-10 ml-28 sm:flex-row;
+  }
+  h2 {
+    @apply text-[40px] font-medium  text-black inline-block px-2 py-2 rounded-[7px];
+  }
+  p {
+    @apply w-145 leading-5  text-[18px];
+  }
+  .service-card {
+    @apply grid grid-cols-1 sm:grid-cols-2 gap-10 w-full mt-18.5;
+    .card {
+      @apply flex items-center justify-between  rounded-[45px] p-12.5 shadow-[0px_5px_0px_#191a23];
+      .text {
+        @apply font-semibold w-fit text-[30px] p-1.75 text-black rounded-[7px];
+      }
+      .left-text {
+        @apply flex flex-col w-55.25 h-52.5 gap-23.25;
+      }
+    }
+  }
+}
+.middle-content {
+  @apply flex items-center rounded-[45px] border border-none w-full my-[23.5px] pr-33.75 overflow-visible;
+  .left-middle-content {
+    @apply flex flex-col gap-6 mr-46.5 w-125 my-15 ml-15;
+    h3 {
+      @apply text-[30px] font-semibold;
+    }
+    p {
+      @apply text-[18px] font-normal;
+    }
+    .button {
+      @apply px-8 py-5  hover:bg-white rounded-2xl text-center text-white hover:text-black border text-xl font-normal leading-7;
+    }
+  }
+  .right-middle {
+    @apply relative;
+  }
+  .right-middle img {
+    @apply relative -right-10;
+  }
+}
+.steps {
+  @apply flex flex-col gap-7.5 mb-35;
+  .step {
+    @apply flex flex-col rounded-[45px] px-15 py-10.25 shadow-[0px_5px_0px_#191a23];
+    &-header {
+      @apply flex justify-between;
+    }
+    &-info {
+      @apply flex items-center gap-6.25;
+      &-number {
+        @apply text-[60px] font-medium;
+      }
+      &-title {
+        @apply text-[30px] font-medium py-[19.5px];
+      }
+    }
+    &-icon {
+      @apply w-14.5 h-14.5 flex justify-center items-center rounded-full;
+      &-inner {
+        @apply flex justify-center items-center relative;
+        p {
+          @apply text-6xl font-bold;
+        }
+      }
+    }
+    &-content {
+      @apply text-[18px] font-normal;
+    }
+    hr {
+      @apply my-7.5;
+    }
+  }
+}
+.case {
+  @apply flex flex-col items-center px-5 h-12.75 gap-10 sm:flex-row;
+  h2 {
+    @apply text-[40px] font-medium  text-black inline-block px-2 py-2 rounded-[7px];
+  }
+  p {
+    @apply w-145  text-[18px] leading-5 h-11.5;
+  }
+}
+.team {
+  @apply grid grid-cols-3 gap-10 mb-10;
+  .team-card {
+    @apply relative border border-gray-300 px-8.75 py-10 rounded-[45px] shadow-[0px_5px_0px_#191a23];
+    .team-card-header {
+      @apply flex items-start relative;
+      .team-card-left {
+        @apply flex items-end gap-4;
+      }
+      .team-card-social {
+        @apply w-8.5 h-8.5 absolute top-3 right-3;
+      }
+    }
+    .team-card-image {
+      @apply w-26.5 h-25.75 rounded-full;
+    }
+    .team-card-info {
+      @apply flex flex-col;
+      .team-card-name {
+        @apply text-lg font-medium;
+      }
+      .team-card-role {
+        @apply text-sm font-normal;
+      }
+    }
+    .team-card-divider {
+      @apply w-full h-px bg-black my-7;
+    }
+    .team-card-description {
+      @apply text-base;
+    }
+  }
+}
+.contact {
+  @apply flex  relative justify-start items-center rounded-[45px] py-15 pl-25 border border-none;
+}
+.footer {
+  @apply rounded-tr-[45px] rounded-tl-[45px] py-10 px-15;
+  .top-nav {
+    @apply flex flex-row justify-between;
+  }
+}
+.contact-detail {
+  @apply mt-16.5 flex flex-row;
+}

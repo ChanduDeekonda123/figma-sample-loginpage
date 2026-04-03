@@ -1,0 +1,135 @@
+@reference "tailwindcss";
+body {
+  font-family: 'Inter', sans-serif;
+  font-size: 20px;
+  line-height: 100%;
+}
+.login-container {
+  @apply min-h-screen flex items-center justify-center leading-[100%];
+  .login-card {
+    @apply w-full max-w-285 h-auto lg:h-150 flex flex-col lg:flex-row overflow-hidden
+          rounded-none md:rounded-none lg:rounded-[50px]
+          shadow-md md:shadow-lg lg:shadow-[20px_20px_25px_rgba(0,0,0,0.1)];
+    .login-left {
+      @apply w-full lg:w-1/2 sm:bg-white md:bg-[#4A4A4A] relative overflow-hidden
+        h-78 md:h-128 lg:h-auto;
+      //  background: var(--color-loginprimary);
+      .login-ellipse {
+        @apply absolute bg-[#181818] rounded-[100%]
+        w-212 h-198.75
+        -top-142.5
+        -left-83
+        rotate-[-18deg]
+        shadow-[0px_30px_60px_rgba(0,0,0,0.1)]
+        md:w-341 md:h-299.25
+        md:-top-198
+        md:-left-113
+        md:rotate-[-18deg]
+        md:shadow-[0px_30px_60px_rgba(0,0,0,0.6)]
+        lg:w-250 lg:h-220
+        lg:-top-[425.96px]
+        lg:-left-90.25
+        lg:rotate-[-32deg];
+      }
+      .login-left-content {
+        @apply absolute text-white w-58.25 h-22.75
+        md:w-md md:h-36.25
+          top-20 left-4
+          md:top-30 md:left-10
+          lg:top-30 lg:left-20
+          flex flex-col items-start gap-1.25 md:gap-3.75;
+        .login-hello {
+          @apply text-[14px] w-fit leading-[100%]  md:text-[28px] lg:text-[28px] font-bold;
+        }
+        .login-title {
+          @apply text-[28px] w-fit  leading-[100%] md:text-[48px] lg:text-[48px] font-bold;
+        }
+        .login-divider {
+          @apply w-55 md:w-100.5 lg:w-93
+          border-t-3 border-white/70;
+        }
+        .login-subtitle {
+          @apply text-[14px] w-fit leading-[100%]  md:text-[20px] lg:text-[20px] font-normal;
+        }
+      }
+    }
+    .login-right {
+      @apply w-full lg:w-1/2 bg-white
+          p-5  md:p-10 lg:p-15;
+      .login-form {
+        @apply w-full lg:h-116 h-135 md:h-107.25 flex flex-col
+          gap-6.25  md:gap-6.25 lg:gap-7.5;
+        .login-heading {
+          @apply text-[18px]  md:text-[25px] lg:text-[35px]
+          font-bold text-[#181818] leading-[100%];
+          span {
+            @apply hidden md:visible;
+          }
+        }
+        .login-main {
+          @apply gap-2.5 lg:gap-5 md:gap-3.75 flex flex-col;
+          .login-input {
+            @apply bg-[#F7F7F9]
+          rounded-lg md:rounded-[10px] gap-2.5
+          h-12.5 md:h-13.75 flex flex-row items-center p-3.75 md:p-3.75;
+            input {
+              @apply w-full bg-transparent outline-none text-[#181818]/80 font-medium
+            text-[14px] leading-[100%] md:text-[16px];
+            }
+          }
+        }
+        .login-options {
+          @apply flex justify-between h-5
+          text-[12px] sm:text-[13px] md:text-[15px] px-2.5
+          text-[#252424]/80 font-normal;
+          .login-remember {
+            @apply flex items-center gap-2;
+            input {
+              @apply w-5 h-5;
+            }
+          }
+        }
+        .button-group {
+          @apply flex flex-col items-start gap-1.25 w-full lg:max-w-112.5;
+          .login-btn {
+            @apply w-full
+          h-12.5 md:h-13
+          flex items-center justify-center
+          p-3.75 gap-2.5
+          bg-[#181818] text-white
+          rounded-[15px] text-[18px]
+          font-medium leading-[100%];
+          }
+          .login-or {
+            @apply w-full
+            h-6.5
+            flex items-center justify-center
+            text-[16px] font-normal
+            text-[#181818]/80;
+          }
+          .login-google {
+            @apply w-full
+          h-12.5 md:h-13
+          flex items-center justify-center
+          p-3.75 gap-2.5
+          border border-black/50
+          bg-white
+          rounded-[15px] text-[18px]
+          font-medium leading-[100%]
+          text-[#181818]/80;
+          }
+          .google-content {
+            @apply flex items-center gap-2.5;
+          }
+        }
+        .login-footer {
+          @apply h-4.75 text-center justify-center font-normal text-[#181818]/80 flex gap-2.5
+          text-[12px] sm:text-[14px] md:text-[14px] lg:text-[16px] leading-[100%];
+          span {
+            @apply font-medium text-[16px] cursor-pointer;
+          }
+        }
+      }
+    }
+  }
+}
